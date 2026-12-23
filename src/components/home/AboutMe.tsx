@@ -1,7 +1,6 @@
 'use client'
 
 import React from 'react'
-import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 
@@ -18,8 +17,8 @@ const AboutMe = () => {
               </div>
             </div>
 
-            <div className="about-content-wrapper grid grid-cols-1 md:grid-cols-2 gap-16 xl:gap-24">
-              <div className="about-text">
+            <div className="about-content-wrapper">
+              <div className="about-text max-w-4xl">
                 <motion.p 
                   className="main-hero_paragraph cc-subtitle mb-16"
                   initial={{ opacity: 0, y: 20 }}
@@ -65,24 +64,6 @@ const AboutMe = () => {
                   </motion.div>
                 </div>
               </div>
-
-              <motion.div 
-                className="about-image relative overflow-hidden aspect-[3/4] bg-gray-100" 
-                style={{ borderRadius: '8px' }}
-                initial={{ opacity: 0, scale: 0.95 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                viewport={{ once: true }}
-              >
-                <Image
-                  src="/images/about me.png"
-                  alt="Jay - Creative Director"
-                  fill
-                  className="object-cover w-full h-full"
-                  priority
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                />
-              </motion.div>
             </div>
 
             {/* Social Links */}
